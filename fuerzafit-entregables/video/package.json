@@ -1,0 +1,11 @@
+{
+  "name": "fuerzafit-demo-video",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "grabar": "node grabar-demo.mjs"
+  },
+  "dependencies": {
+    "playwright-core": "1.66.0"
+  }
+}

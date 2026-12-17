@@ -1,0 +1,65 @@
+{
+  "results": [
+    {
+      "name": "01-inicio",
+      "ok": true,
+      "url": "http://localhost:4179/",
+      "note": ""
+    },
+    {
+      "name": "02-planes-mensual",
+      "ok": true,
+      "url": "http://localhost:4179/planes",
+      "note": ""
+    },
+    {
+      "name": "03-planes-larga",
+      "ok": true,
+      "url": "http://localhost:4179/planes",
+      "note": ""
+    },
+    {
+      "name": "04-clases",
+      "ok": true,
+      "url": "http://localhost:4179/clases",
+      "note": "14 filas"
+    },
+    {
+      "name": "05-clases-filtrado",
+      "ok": true,
+      "url": "http://localhost:4179/clases?disciplina=yoga&disciplina=pilates&nivel=principiante",
+      "note": "3 filas"
+    },
+    {
+      "name": "06-reserva-form",
+      "ok": true,
+      "url": "http://localhost:4179/clases/ses-1",
+      "note": ""
+    },
+    {
+      "name": "07-reserva-error",
+      "ok": true,
+      "url": "http://localhost:4179/clases/ses-1",
+      "note": "5 campos con error"
+    },
+    {
+      "name": "08-reserva-ok",
+      "ok": true,
+      "url": "http://localhost:4179/clases/ses-1",
+      "note": "Tu código de reserva es FF-0001"
+    },
+    {
+      "name": "09-clase-llena",
+      "ok": true,
+      "url": "http://localhost:4179/clases/ses-4",
+      "note": ""
+    },
+    {
+      "name": "10-404",
+      "ok": true,
+      "url": "http://localhost:4179/no-existe",
+      "note": ""
+    }
+  ],
+  "consoleErrors": []
+}

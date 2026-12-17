@@ -1,0 +1,51 @@
+{
+  "trimStart": 0.954,
+  "trimEnd": 159.433,
+  "raw": "/home/paul/Projects/cibertec/web/fuerzafit-entregables/video/raw/page@0bbe44d7e622232b4f549d1b5bbddaae.webm",
+  "timeline": [
+    {
+      "name": "Tarjeta de inicio",
+      "t": 0
+    },
+    {
+      "name": "1. Inicio: hero y próximas clases",
+      "t": 4.003
+    },
+    {
+      "name": "2. Planes: mensual y larga duración",
+      "t": 31.249000000000002
+    },
+    {
+      "name": "3. Clases: yoga y pilates, principiante",
+      "t": 62.977
+    },
+    {
+      "name": "4. Sesión llena: no se puede reservar",
+      "t": 82.77000000000001
+    },
+    {
+      "name": "5. Reservar ses-1: errores, datos y confirmación",
+      "t": 92.74000000000001
+    },
+    {
+      "name": "6. Clases: ses-1 pasa de 14/20 a 15/20",
+      "t": 123.771
+    },
+    {
+      "name": "7. F5 con filtros: URL se mantiene, cupo vuelve a la semilla",
+      "t": 132.18699999999998
+    },
+    {
+      "name": "8. Ruta inexistente: 404",
+      "t": 148.132
+    },
+    {
+      "name": "Tarjeta final: Gracias",
+      "t": 153.87099999999998
+    },
+    {
+      "name": "Fin",
+      "t": 158.47899999999998
+    }
+  ]
+}
